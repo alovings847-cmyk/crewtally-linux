@@ -1,0 +1,41 @@
+{
+  "app": "sh studio",
+  "default_access": "loopback only / trusted single-user; not an authentication boundary",
+  "default_models": "paused",
+  "dependencies": "Linux, Python >=3.12 with sqlite3 and ssl; no pip install",
+  "derived_from_AQ": false,
+  "package": "Agent-Studio-R2.3-RC1",
+  "private": true,
+  "release": "Linux private / R2.3 RC1",
+  "reviewed_source_changes": [
+    {
+      "after": "6c78f4672ec6d61ed10d2058016a54e432c4cec80849527d1985c5222e58f031",
+      "before": "5aef4fd92e7934b86a949585c8468de733f059294c288eaedc824723ddf57fb8",
+      "path": "CHECKLIST.md"
+    },
+    {
+      "after": "f1628475c530bdf66cc5df1c22d12eaef1817be8cad1f4eb39e229e8d2841bd9",
+      "before": "11f720de4f99666de69fda9999b7dcfdbe39bab1011c43158522f9894b6298ef",
+      "path": "README.md"
+    },
+    {
+      "after": "8416350f1ea22ee07c8744f0de54b052a3950e61e101cdda1cf92da38de53e49",
+      "before": "93a8cd5a490d80b6eff688a4b4b16e390e10db18699ec15393a88438762930f1",
+      "path": "launch.py"
+    },
+    {
+      "after": "46c1c0518272ea68d8747ea71b0399aaed4c78fb32364ffaadb38fe86ac88a6e",
+      "before": "817f900cfa0876ea97bee6a66001da5b6e5ef04b873ede82d185ea402531b8d1",
+      "path": "workbench/plan_candidates.py"
+    }
+  ],
+  "schema": 1,
+  "source": "Agent-Studio-Linux-Private-R2.2.zip",
+  "source_kit_sha256": "f6855cebe747bd870568afe5081dec0d4208d476e86270c7015a93694605f5aa",
+  "source_sha256": "a7d06a9c47ca4d51c2bbae93cd5b9ea1a7237290d24572aa7f09458ab00ea176",
+  "candidate_parent_sha256": "e718f898fd4899b1bc890a7c7448ea6d5d635774c4a33ff3650701d40fa32b37",
+  "candidate_changes": [
+    "DNS diagnostic, no automatic retry",
+    "Explicit lowercase plan identifier contract"
+  ]
+}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>搭档 · 项目工作室</title><link rel="stylesheet" href="/ui.css"><script defer src="/ui.js"></script></head>
+<body>
+<a href="#content" class="skip">跳到主要内容</a>
+<div class="shell">
+<aside class="sidebar" aria-label="工作室导航" id="rail">
+  <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 4c1.8 7.2 4.8 10.1 12 12-7.2 1.9-10.2 4.8-12 12C14.2 20.8 11.2 17.9 4 16c7.2-1.9 10.2-4.8 12-12Z" fill="currentColor"/><circle cx="16" cy="16" r="3.2" fill="#263657"/></svg></span><span>搭档<small>项目工作室</small></span></a>
+  <nav id="nav" aria-label="主导航"></nav>
+  <div class="rail-projects"><div class="rail-label">我的项目<button type="button" data-act="new" class="icon-button" aria-label="新建项目" title="新建项目">+</button></div><div id="rail-projects"></div></div>
+  <div class="rail-bottom" id="rail-bottom"></div>
+</aside>
+<div class="main-shell">
+<header class="topline"><button type="button" id="mobile-menu" data-act="menu" class="icon-button" aria-controls="rail" aria-expanded="false" aria-label="打开导航">☰</button><div class="breadcrumb" id="breadcrumb">工作室</div><div class="environment"><i aria-hidden="true"></i>本机工作区</div></header>
+<main class="page" id="content" tabindex="-1"><p>正在打开本机工作区…</p></main>
+</div>
+</div>
+<div id="notice" role="status" aria-live="polite" hidden></div>
+<div id="shade" hidden data-act="close-menu"></div>
+<aside id="scope-drawer" aria-label="会话面板" hidden></aside>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body></html>
