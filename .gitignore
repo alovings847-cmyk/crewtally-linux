@@ -1,0 +1,38 @@
+# 本机凭据和私有配置
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# 工作区、数据库和运行记录。数据目录必须放在程序目录之外。
+AgentStudio-Private-*/
+workspace/
+.studio-background/
+.studio-service.log*
+.restore-baseline.json
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.log.*
+*.jsonl
+logs/
+
+# 私有备份、导出与临时文件
+studio-backup.*/
+backups/
+exports/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
