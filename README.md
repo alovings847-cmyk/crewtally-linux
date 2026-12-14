@@ -6,7 +6,7 @@ CrewTally 把需求、分工和每版交付放回同一个项目。**秘书**（
 
 **任务看板**从「项目运行」点进去：「组运行」看谁在做、进度如何，「跨组衔接」看谁在等哪份成果。点开交付项就能核对版本、审核或退回。任务跑完，不等于你已验收。
 
-[下载 Linux RC1](https://github.com/alovings847-cmyk/crewtally-linux/releases/tag/v2.3.0-rc.1) · [验收范围](RELEASE-STATUS.md) · [个人非商业许可](LICENSE)
+[下载 Linux RC2 源码包](https://github.com/alovings847-cmyk/crewtally-linux/archive/refs/heads/release-v2.3.0-rc.2.zip) · [验收范围](RELEASE-STATUS.md) · [GPLv3 许可证](LICENSE)
 
 ### 真实界面
 
@@ -34,7 +34,7 @@ flowchart TD
 
 **适用环境：** 可信的单人 Linux 主机，普通用户，完整 Python 3.12 或 3.13（含 sqlite3、ssl、zlib），无需安装 pip 包。后台另需 pidfd、`/proc` 和本机文件锁。不要用 root、共享盘、同步盘或不可信的多用户主机。
 
-1. 到 [R2.3 RC1 发布页](https://github.com/alovings847-cmyk/crewtally-linux/releases/tag/v2.3.0-rc.1)，下载**正文**里的 `CrewTally-Linux-v2.3.0-rc.1.zip`。解压到新建空目录，进入含 `studio` 的目录。包内仍有旧名 Agent Studio，属同一版本。不要覆盖旧安装，也不要在有 `.git` 的克隆目录直接启动。
+1. 下载 [R2.3 RC2 源码包](https://github.com/alovings847-cmyk/crewtally-linux/archive/refs/heads/release-v2.3.0-rc.2.zip)。解压到新建空目录，进入含 `studio` 的目录。不要覆盖旧安装，也不要在有 `.git` 的克隆目录直接启动。
 2. 如果 `python3` 不是上述版本，先在当前终端调整 PATH。运行以下命令，任一步报错就停下：
 
 ```sh

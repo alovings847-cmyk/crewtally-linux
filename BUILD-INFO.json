@@ -4,9 +4,9 @@
   "default_models": "paused",
   "dependencies": "Linux, Python >=3.12 with sqlite3 and ssl; no pip install",
   "derived_from_AQ": false,
-  "package": "Agent-Studio-R2.3-RC1",
-  "private": true,
-  "release": "Linux private / R2.3 RC1",
+  "package": "CrewTally-Linux-v2.3.0-rc.2",
+  "private": false,
+  "release": "Linux public / R2.3 RC2",
   "reviewed_source_changes": [
     {
       "after": "6c78f4672ec6d61ed10d2058016a54e432c4cec80849527d1985c5222e58f031",
@@ -37,5 +37,7 @@
   "candidate_changes": [
     "DNS diagnostic, no automatic retry",
     "Explicit lowercase plan identifier contract"
-  ]
+  ],
+  "license": "GPL-3.0-only",
+  "reviewed_source_changes_note": "Historical RC1 source changes, not current file checksums. See SHA256SUMS.txt for the exact RC2 files."
 }
